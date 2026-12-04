@@ -11,7 +11,7 @@ class Seite(BaseHTTPRequestHandler):
         html = f"""<!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><title>Achims Python-Container</title></head>
 <body style="font-family:sans-serif;text-align:center;margin-top:15%">
-  <h1>Hallo, ich bin Obi und lerne Docker! &#x1F40D;&#x1F433;</h1>
+  <h1>Hallo, ich bin Obi van Kenobi und lerne Docker! &#x1F40D;&#x1F433;</h1>
   <p>Diese Seite wurde gerade von Python gebaut: {jetzt}</p>
   <p>Aufrufe seit dem Start des Containers: {besuche}</p>
 </body></html>"""
